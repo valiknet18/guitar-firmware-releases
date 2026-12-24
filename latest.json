@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "parts": {
+    "teensy": {
+      "version": "1.0.0",
+      "proto": 5,
+      "min_pc_app": "1.0.0",
+      "file": "teensy/1.0.0/teensy41-nam-ctl.hex",
+      "size": 753540,
+      "sha256": "558c17a1912d1944d85ff4bd866fd36f94e4874e2764ff6ccd5a1ac80af36242",
+      "commit": "cd675e4fffe9800be190ca11151499fd414e92c6",
+      "date": "2026-12-24",
+      "notes": []
+    },
+    "esp": {
+      "version": "1.0.0",
+      "proto": 5,
+      "min_pc_app": "1.0.0",
+      "file": "esp/1.0.0/esp-ctl.bin",
+      "size": 1344864,
+      "sha256": "979096b9559a713feeb094f2a63daf793b99f382a49ec53d41a5bb6faba435fa",
+      "commit": "cd675e4fffe9800be190ca11151499fd414e92c6",
+      "date": "2026-12-24",
+      "notes": []
+    },
+    "pc-app": {
+      "version": "1.0.0",
+      "file": "pc-app/1.0.0/pc-app.exe",
+      "size": 3537408,
+      "sha256": "0ce30ff6c07763333da83dfaa6f9245cc44fd782dd1e716fadb192337dbc966f",
+      "commit": "cd675e4fffe9800be190ca11151499fd414e92c6",
+      "date": "2026-12-24",
+      "notes": []
+    }
+  }
+}
