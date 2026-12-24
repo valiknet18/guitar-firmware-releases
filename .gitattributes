@@ -1,2 +1,2 @@
-# Файли звіряють за SHA-256: Git не повинен міняти в них кінці рядків.
+# Files are verified by SHA-256: Git must not change their line endings.
 * -text

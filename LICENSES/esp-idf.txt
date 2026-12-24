@@ -8845,7 +8845,7 @@ only for attribution purposes and any distribution of this software
 after February 11, 2012 is no longer under the GPL v2 option.
 
 ================================================================================
-# ESP-IDF v5.5.5, components/esp_system/ubsan.c (початок файла)
+# ESP-IDF v5.5.5, components/esp_system/ubsan.c (start of the file)
 ================================================================================
 
 // Copyright (c) 2016, Linaro Limited
@@ -8875,7 +8875,7 @@ after February 11, 2012 is no longer under the GPL v2 option.
 // POSSIBILITY OF SUCH DAMAGE.
 
 ================================================================================
-# ESP-IDF v5.5.5, components/heap/tlsf/tlsf.c (початок файла)
+# ESP-IDF v5.5.5, components/heap/tlsf/tlsf.c (start of the file)
 ================================================================================
 
 /*
@@ -8885,14 +8885,14 @@ after February 11, 2012 is no longer under the GPL v2 option.
  */
 
 ================================================================================
-# ESP-IDF v5.5.5, components/mbedtls/mbedtls/3rdparty/everest/library/Hacl_Curve25519.c (початок файла)
+# ESP-IDF v5.5.5, components/mbedtls/mbedtls/3rdparty/everest/library/Hacl_Curve25519.c (start of the file)
 ================================================================================
 
 /* Copyright (c) INRIA and Microsoft Corporation. All rights reserved.
    Licensed under the Apache 2.0 License. */
 
 ================================================================================
-# ESP-IDF v5.5.5, components/mbedtls/mbedtls/3rdparty/p256-m/p256-m/p256-m.c (початок файла)
+# ESP-IDF v5.5.5, components/mbedtls/mbedtls/3rdparty/p256-m/p256-m/p256-m.c (start of the file)
 ================================================================================
 
 /*
@@ -8904,7 +8904,7 @@ after February 11, 2012 is no longer under the GPL v2 option.
  */
 
 ================================================================================
-# ESP-IDF v5.5.5, components/wpa_supplicant/esp_supplicant/src/crypto/fastpbkdf2.c (початок файла)
+# ESP-IDF v5.5.5, components/wpa_supplicant/esp_supplicant/src/crypto/fastpbkdf2.c (start of the file)
 ================================================================================
 
 /*
@@ -8914,7 +8914,7 @@ after February 11, 2012 is no longer under the GPL v2 option.
  */
 
 ================================================================================
-# ESP-IDF v5.5.5, components/xtensa/include/xtensa/hal.h (початок файла)
+# ESP-IDF v5.5.5, components/xtensa/include/xtensa/hal.h (start of the file)
 ================================================================================
 
 /*
@@ -8956,7 +8956,7 @@ after February 11, 2012 is no longer under the GPL v2 option.
 */
 
 ================================================================================
-# компілятор xtensa-esp-elf esp-14.2.0_20260121, newlib/COPYING.NEWLIB
+# xtensa-esp-elf compiler esp-14.2.0_20260121, newlib/COPYING.NEWLIB
 ================================================================================
 
 The newlib subdirectory is a collection of software from several sources.
@@ -10253,7 +10253,7 @@ OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 SUCH DAMAGE.
 
 ================================================================================
-# компілятор xtensa-esp-elf esp-14.2.0_20260121, gcc/COPYING.RUNTIME
+# xtensa-esp-elf compiler esp-14.2.0_20260121, gcc/COPYING.RUNTIME
 ================================================================================
 
 GCC RUNTIME LIBRARY EXCEPTION
@@ -10330,7 +10330,7 @@ presumption that third-party software is unaffected by the copyleft
 requirements of the license of GCC.
 
 ================================================================================
-# компілятор xtensa-esp-elf esp-14.2.0_20260121, gcc/COPYING3
+# xtensa-esp-elf compiler esp-14.2.0_20260121, gcc/COPYING3
 ================================================================================
 
                     GNU GENERAL PUBLIC LICENSE

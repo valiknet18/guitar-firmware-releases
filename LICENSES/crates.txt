@@ -389,14 +389,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ================================================================================
-# bbqueue 0.5.1, файла ліцензії немає
+# bbqueue 0.5.1, no license file
 ================================================================================
 
-Файла ліцензії в крейті bbqueue 0.5.1 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT OR Apache-2.0
-  автори: James Munns
-  код: https://github.com/jamesmunns/bbqueue
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate bbqueue 0.5.1 has no license file. Its authors state in Cargo.toml:
+  license: MIT OR Apache-2.0
+  authors: James Munns
+  source: https://github.com/jamesmunns/bbqueue
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
 # bitfield 0.13.2, LICENSE-APACHE
@@ -1079,24 +1079,24 @@ freely, subject to the following restrictions:
 3. This notice may not be removed or altered from any source distribution.
 
 ================================================================================
-# cortex-m 0.7.10, файла ліцензії немає
+# cortex-m 0.7.10, no license file
 ================================================================================
 
-Файла ліцензії в крейті cortex-m 0.7.10 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT OR Apache-2.0
-  автори: не вказано
-  код: https://github.com/rust-embedded/cortex-m
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate cortex-m 0.7.10 has no license file. Its authors state in Cargo.toml:
+  license: MIT OR Apache-2.0
+  authors: not stated
+  source: https://github.com/rust-embedded/cortex-m
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
-# cortex-m-rt 0.7.7, файла ліцензії немає
+# cortex-m-rt 0.7.7, no license file
 ================================================================================
 
-Файла ліцензії в крейті cortex-m-rt 0.7.7 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT OR Apache-2.0
-  автори: не вказано
-  код: https://github.com/rust-embedded/cortex-m
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate cortex-m-rt 0.7.7 has no license file. Its authors state in Cargo.toml:
+  license: MIT OR Apache-2.0
+  authors: not stated
+  source: https://github.com/rust-embedded/cortex-m
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
 # cpufeatures 0.3.2, LICENSE-MIT
@@ -1221,24 +1221,24 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================================
-# embassy-futures 0.1.2, файла ліцензії немає
+# embassy-futures 0.1.2, no license file
 ================================================================================
 
-Файла ліцензії в крейті embassy-futures 0.1.2 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT OR Apache-2.0
-  автори: не вказано
-  код: https://github.com/embassy-rs/embassy
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate embassy-futures 0.1.2 has no license file. Its authors state in Cargo.toml:
+  license: MIT OR Apache-2.0
+  authors: not stated
+  source: https://github.com/embassy-rs/embassy
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
-# embassy-sync 0.8.0, файла ліцензії немає
+# embassy-sync 0.8.0, no license file
 ================================================================================
 
-Файла ліцензії в крейті embassy-sync 0.8.0 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT OR Apache-2.0
-  автори: не вказано
-  код: https://github.com/embassy-rs/embassy
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate embassy-sync 0.8.0 has no license file. Its authors state in Cargo.toml:
+  license: MIT OR Apache-2.0
+  authors: not stated
+  source: https://github.com/embassy-rs/embassy
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
 # embedded-can 0.4.1, LICENSE-MIT
@@ -2556,14 +2556,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-# imxrt-ral 0.6.3, файла ліцензії немає
+# imxrt-ral 0.6.3, no license file
 ================================================================================
 
-Файла ліцензії в крейті imxrt-ral 0.6.3 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT/Apache-2.0
-  автори: Tom Burdick, Ian McIntyre
-  код: https://github.com/imxrt-rs/imxrt-ral
-Загальний текст: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
+The crate imxrt-ral 0.6.3 has no license file. Its authors state in Cargo.toml:
+  license: MIT/Apache-2.0
+  authors: Tom Burdick, Ian McIntyre
+  source: https://github.com/imxrt-rs/imxrt-ral
+General text: rust/licenses/Apache-2.0.txt, rust/licenses/MIT.txt
 
 ================================================================================
 # imxrt-rt 0.1.9, LICENSE-MIT
@@ -4713,14 +4713,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ================================================================================
-# void 1.0.2, файла ліцензії немає
+# void 1.0.2, no license file
 ================================================================================
 
-Файла ліцензії в крейті void 1.0.2 немає. Автори вказали в Cargo.toml:
-  ліцензія: MIT
-  автори: Jonathan Reem
-  код: https://github.com/reem/rust-void.git
-Загальний текст: rust/licenses/MIT.txt
+The crate void 1.0.2 has no license file. Its authors state in Cargo.toml:
+  license: MIT
+  authors: Jonathan Reem
+  source: https://github.com/reem/rust-void.git
+General text: rust/licenses/MIT.txt
 
 ================================================================================
 # volatile-register 0.2.2, LICENSE-MIT

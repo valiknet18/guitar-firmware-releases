@@ -1,37 +1,38 @@
-# Гітарний процесор: готові файли
+# Guitar processor: ready-to-use files
 
-Тут лежать готові програми гітарного процесора на Teensy 4.1 та ESP32. Код закритий.
+Ready-to-use programs for a guitar processor built on Teensy 4.1 and ESP32. The source code
+is private.
 
-| Тека | Що це | Файл |
+| Folder | What it is | File |
 |---|---|---|
-| `teensy/` | прошивка плати звуку (Teensy 4.1) | `teensy41-nam-ctl.hex` |
-| `esp/` | прошивка плати керування (ESP32) | `esp-ctl.bin` |
-| `pc-app/` | застосунок для Windows | `pc-app.exe` |
+| `teensy/` | audio board firmware (Teensy 4.1) | `teensy41-nam-ctl.hex` |
+| `esp/` | control board firmware (ESP32) | `esp-ctl.bin` |
+| `pc-app/` | Windows application | `pc-app.exe` |
 
-Кожна версія має свою теку, наприклад `pc-app/1.0.0/pc-app.exe`. Викладений файл більше не
-змінюється: інша збірка — інша версія. Частини мають незалежні номери.
+Each version has its own folder, for example `pc-app/1.0.0/pc-app.exe`. A published file never
+changes: a different build gets a different version. The parts are versioned independently.
 
-## Яка версія остання
+## Which version is the latest
 
-Це записано в [`latest.json`](latest.json): для кожної частини — версія, шлях до файла (`file`),
-розмір, SHA-256, дата й зміни (`notes`). `min_pc_app` — найстаріша версія `pc-app`, яка вміє
-керувати цією прошивкою. Поки файла немає, жодної версії ще не випущено.
+See [`latest.json`](latest.json). For each part it gives the version, the path to the file
+(`file`), its size, SHA-256, date and changes (`notes`). `min_pc_app` is the oldest `pc-app`
+version that can control this firmware. If `latest.json` is missing, nothing has been released yet.
 
-Завантажити файл: відкрити його тут і натиснути «Download raw file» або взяти за адресою
+To download a file, open it here and click "Download raw file", or use this address:
 
 ```text
 https://raw.githubusercontent.com/valiknet18/guitar-firmware-releases/main/<file>
 ```
 
-Перевірити завантажене в PowerShell — результат має збігтися з `sha256`:
+To check a download in PowerShell, compare the result with `sha256`:
 
 ```powershell
 (Get-FileHash -Algorithm SHA256 .\pc-app.exe).Hash.ToLower()
 ```
 
-`pc-app.exe` не має цифрового підпису, тож Windows може показати попередження.
+`pc-app.exe` is not digitally signed, so Windows may show a warning.
 
-## Ліцензії
+## Licenses
 
-Сторонній код і його ліцензії — [`THIRD-PARTY.txt`](THIRD-PARTY.txt) і тека
-[`LICENSES/`](LICENSES/).
+Third-party code and its licenses: [`THIRD-PARTY.txt`](THIRD-PARTY.txt) and the
+[`LICENSES/`](LICENSES/) folder.
