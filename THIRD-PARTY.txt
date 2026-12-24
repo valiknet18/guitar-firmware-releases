@@ -1,0 +1,126 @@
+Сторонній код у файлах цього репозиторію
+========================================
+
+Список і тексти зібрано програмою з джерел, якими зібрано файли.
+
+Не крейти
+---------
+
+nam-embedded, рушій NAM A2-Lite | MIT | teensy
+  Тексти: LICENSES/nam-embedded/ (NOTICE — матеріали NeuralAmpModelerCore, MIT).
+imxrt-log 0.2.0 з локальною правкою | MIT OR Apache-2.0 | teensy
+  Тексти: LICENSES/imxrt-log/.
+Стандартна бібліотека Rust 1.100.1 | MIT OR Apache-2.0 | teensy, pc-app
+Стандартна бібліотека Rust 1.100.0-nightly (тулчейн Espressif) | MIT OR Apache-2.0 | esp
+  Тексти, також для її власних залежностей: LICENSES/rust/.
+ESP-IDF v5.5.5 | Apache-2.0 | esp
+  У ньому є сторонній код: FreeRTOS (MIT), lwIP (BSD), Mbed TLS (Apache-2.0),
+  wpa_supplicant (BSD), http_parser (MIT), TLSF (BSD) та інший. Повний перелік і
+  тексти: LICENSES/esp-idf.txt.
+newlib і libgcc з компілятора xtensa-esp-elf | BSD; GPL-3.0 з винятком GCC Runtime Library | esp
+  Тексти: кінець LICENSES/esp-idf.txt.
+Рушій Microsoft Visual C++, вбудований у програму | умови Microsoft Visual Studio | pc-app
+
+Крейти Rust
+-----------
+
+Назва й версія | ліцензія | у якому файлі | файли ліцензії в крейті.
+Тексти: LICENSES/crates.txt. Крейтів, які працюють лише під час збірки, тут немає.
+
+atomic-waker 1.1.2 | Apache-2.0 OR MIT | esp | LICENSE-APACHE, LICENSE-MIT, LICENSE-THIRD-PARTY
+bare-metal 0.2.5 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+base64 0.23.1 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+bbqueue 0.5.1 | MIT OR Apache-2.0 | teensy | файла ліцензії немає
+bitfield 0.13.2 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+bitflags 2.13.2 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+block-buffer 0.12.3 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+byteorder 1.5.1 | Unlicense OR MIT | teensy, esp | COPYING, LICENSE-MIT, UNLICENSE
+bytes 1.12.2 | MIT | pc-app | LICENSE
+cfg-if 1.0.5 | MIT OR Apache-2.0 | teensy, esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+compile-fmt 0.1.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+const_format 0.2.37 | Zlib | esp | LICENSE-ZLIB.md
+cortex-m 0.7.10 | MIT OR Apache-2.0 | teensy | файла ліцензії немає
+cortex-m-rt 0.7.7 | MIT OR Apache-2.0 | teensy | файла ліцензії немає
+cpufeatures 0.3.2 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+critical-section 1.2.0 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+crypto-common 0.2.2 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+digest 0.11.3 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+embassy-futures 0.1.2 | MIT OR Apache-2.0 | esp | файла ліцензії немає
+embassy-sync 0.8.0 | MIT OR Apache-2.0 | esp | файла ліцензії немає
+embedded-can 0.4.1 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+embedded-hal 0.2.7 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+embedded-hal 1.0.0 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+embedded-hal-async 1.0.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+embedded-hal-nb 1.0.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+embedded-io 0.6.1 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+embedded-io 0.7.1 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+embedded-io-async 0.7.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+embedded-svc 0.29.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+enumset 1.1.15 | MIT/Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+esp-idf-hal 0.48.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+esp-idf-svc 0.54.2 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+esp-idf-sys 0.39.0 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+futures 0.3.34 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+futures-channel 0.3.34 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+futures-core 0.3.34 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+futures-io 0.3.34 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+futures-sink 0.3.34 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+futures-task 0.3.34 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+futures-util 0.3.34 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+getrandom 0.2.17 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+hash32 0.3.1 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+heapless 0.9.4 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+http 1.6.0 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+httparse 1.10.1 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+hybrid-array 0.4.16 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+imxrt-boot-gen 0.4.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-dma 0.2.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-hal 0.6.1 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-iomuxc 0.3.2 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-log 0.2.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-ral 0.6.3 | MIT/Apache-2.0 | teensy | файла ліцензії немає
+imxrt-rt 0.1.9 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+imxrt-usbd 0.4.3 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+itoa 1.0.19 | MIT OR Apache-2.0 | esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+konst 0.2.20 | Zlib | esp | LICENSE-ZLIB.md
+konst_macro_rules 0.2.19 | Zlib | esp | LICENSE-ZLIB.md
+libc 0.2.191 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+libm 0.2.16 | MIT | teensy | LICENSE.txt
+log 0.4.35 | MIT OR Apache-2.0 | teensy, esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+memchr 2.8.4 | Unlicense OR MIT | esp, pc-app | COPYING, LICENSE-MIT, UNLICENSE
+nb 0.1.3 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+nb 1.1.0 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+num_enum 0.7.6 | BSD-3-Clause OR MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-BSD, LICENSE-MIT
+once_cell 1.21.4 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+percent-encoding 2.3.2 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+pin-project-lite 0.2.19 | Apache-2.0 OR MIT | teensy | LICENSE-APACHE, LICENSE-MIT
+portable-atomic 1.15.0 | Apache-2.0 OR MIT | teensy | LICENSE-APACHE, LICENSE-MIT
+ral-registers 0.1.3 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+ring 0.17.14 | Apache-2.0 AND ISC | pc-app | LICENSE, LICENSE-BoringSSL, LICENSE-other-bits
+rustls 0.23.49 | Apache-2.0 OR ISC OR MIT | pc-app | LICENSE-APACHE, LICENSE-ISC, LICENSE-MIT
+rustls-pki-types 1.16.0 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+rustls-webpki 0.103.17 | ISC | pc-app | LICENSE
+serde 1.0.230 | MIT OR Apache-2.0 | esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+serde_core 1.0.230 | MIT OR Apache-2.0 | esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+serde_json 1.0.157 | MIT OR Apache-2.0 | esp, pc-app | LICENSE-APACHE, LICENSE-MIT
+sha2 0.11.1 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+stable_deref_trait 1.2.1 | MIT OR Apache-2.0 | teensy, esp | LICENSE-APACHE, LICENSE-MIT
+static_cell 2.1.1 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+subtle 2.6.1 | BSD-3-Clause | pc-app | LICENSE
+teensy4-bsp 0.6.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+teensy4-fcb 0.5.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+teensy4-pins 0.4.0 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+typenum 1.20.1 | MIT OR Apache-2.0 | pc-app | LICENSE, LICENSE-APACHE, LICENSE-MIT
+uncased 0.9.10 | MIT OR Apache-2.0 | esp | LICENSE-APACHE, LICENSE-MIT
+untrusted 0.9.0 | ISC | pc-app | LICENSE.txt
+ureq 3.5.0 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+ureq-proto 0.6.5 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE.txt, LICENSE-MIT.txt
+usb-device 0.3.3 | MIT | teensy | LICENSE
+usbd-serial 0.2.2 | MIT | teensy | LICENSE
+utf8-zero 0.8.1 | MIT OR Apache-2.0 | pc-app | LICENSE-APACHE, LICENSE-MIT
+vcell 0.1.3 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+void 1.0.2 | MIT | teensy, esp | файла ліцензії немає
+volatile-register 0.2.2 | MIT OR Apache-2.0 | teensy | LICENSE-APACHE, LICENSE-MIT
+webpki-roots 1.0.12 | CDLA-Permissive-2.0 | pc-app | LICENSE
+zeroize 1.9.2 | Apache-2.0 OR MIT | pc-app | LICENSE-APACHE, LICENSE-MIT
+zmij 1.0.23 | MIT | esp, pc-app | LICENSE-MIT
